@@ -6,6 +6,8 @@ Python 3.13, standard library only.
 
 from pathlib import Path
 
+# The joke: six hours of work to avoid five minutes of work — the laziest
+# person in the room is also the one who found the shortcut.
 LINE = (
     "I spent six hours automating a five-minute chore, "
     "and it was the hardest I've ever worked at doing nothing."
